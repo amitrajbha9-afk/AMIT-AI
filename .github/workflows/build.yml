@@ -29,7 +29,7 @@ jobs:
           rm -rf app/src/main/assets/model-en
           mv vosk-model-small-en-us-0.15 app/src/main/assets/model-en
       - name: Build debug APK
-        run: cd "$PROJECT" && gradle assembleDebug --no-daemon --stacktrace
+        run: cd "$PROJECT" && gradle assembleDebug --no-daemon ...assembleDebug --no-daemon
       - uses: softprops/action-gh-release@v2
         with:
           tag_name: build-${{ github.run_number }}
